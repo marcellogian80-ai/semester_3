@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Roti Bahagia</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Toko Roti Bahagia</h1>
+
+        <input type="hidden" id="id_roti">
+
+        <input
+            type="text"
+            id="nama_roti"
+            placeholder="Masukkan nama roti">
+
+        <input
+            type="number"
+            id="harga"
+            placeholder="Masukkan harga">
+
+        <button
+            id="btnSimpan"
+            onclick="simpanData()">
+
+            Tambah Roti
+
+        </button>
+
+        <button
+            id="btnBatal"
+            onclick="batalEdit()"
+            hidden>
+
+            Batal
+
+        </button>
+
+        <hr>
+
+        <h2>Daftar Roti</h2>
+
+        <div id="daftarRoti"></div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
